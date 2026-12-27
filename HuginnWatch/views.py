@@ -16,7 +16,7 @@ try:
 except Exception:
     OPENAI_AVAILABLE = False
 
-NVD_API_KEY = "447dd0ae-c980-4cce-a348-864baedc5988"
+NVD_API_KEY = os.getenv("NVD_API_KEY", "")
 
 # -------------------------------
 # API Root
